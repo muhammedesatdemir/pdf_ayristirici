@@ -38,3 +38,7 @@ Açılan pencerede:
 
 ## Lisans
 MIT 
+
+## İletişim
+- ai@iletisim.gov.tr
+- demirmuhammedesat@gmail.com
